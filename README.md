@@ -38,7 +38,7 @@ A free web app for US renters to record a home at move-in, or a rental car at pi
 [Live](https://depositkit.varuntx.us)
 
 **[Orchestra AI](https://github.com/VarunTx/orchestra-ai): self-hosted control plane on Conductor OSS** (earlier project)  
-Projects, health checks, incidents and durable workflows in one dashboard, with scoped API tokens and an MCP server so coding agents can operate it. Orchestra Review grew out of it.
+Projects, health checks, incidents and durable workflows in one dashboard, with scoped API tokens and an MCP server so coding agents can operate it. Orchestra Review grew out of it..
 
 ---
 
