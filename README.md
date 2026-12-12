@@ -6,7 +6,7 @@
 [![Followers](https://img.shields.io/github/followers/VarunTx?label=Followers&style=flat&color=0284c7)](https://github.com/VarunTx?tab=followers)
 [![Stars](https://img.shields.io/github/stars/VarunTx?affiliations=OWNER&label=Stars&style=flat&color=0284c7)](https://github.com/VarunTx?tab=repositories)
 
-**Applied AI Engineer** · San Francisco Bay Area · Open to full-time Applied AI / AI Engineer roles
+**Applied AI Engineer** · San Francisco Bay Area · Open to full-time Applied AI / AI Engineer positions
 
 [Portfolio](https://varuntx.us) · [Selected work](#selected-work) · [Writing](https://varuntx.us/blog/) · [LinkedIn](https://www.linkedin.com/in/varun-talari-8b301620b) · [Email](mailto:hi@varuntx.us)
 
